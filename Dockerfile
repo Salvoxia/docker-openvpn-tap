@@ -9,6 +9,7 @@ LABEL maintainer="Salvoxia <salvoxia@blindfish.info>"
 
 # Testing: pamtester
 RUN <<EOT
+    set -eux
     echo "http://dl-cdn.alpinelinux.org/alpine/edge/testing/" >> /etc/apk/repositories
     apk add --update openvpn=2.7.10-r0 
     apk add --update openvpn-auth-pam=2.7.10-r0
